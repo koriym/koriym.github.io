@@ -74,9 +74,9 @@ Takeda, who was chairing the meeting, answered first. It is recorded like this.
 >
 > We also believe that we can learn from other mature industries with longer histories than ours, such as movies and other forms of media. I have been managing the company mainly from a hardware perspective, so I would like to ask Mr. Miyamoto, who has been observing the content industry, to share his view.
 
-I was astonished. "No simple solution. One of the larger waves. The industries and media that came before are a point of reference"... A tone wholly unlike the Q&A so far. He took the question straight on, and did not fold it into some easy answer.
+I was astonished. "No easy solution. A part of a large fluctuation. We can learn from other mature industries"... A tone wholly unlike the Q&A so far. He took the question straight on, and did not fold it into some easy answer.
 
-And then, of all things, he passed the question to Miyamoto!
+And then, to my surprise, he passed the question to Miyamoto!
 
 ## Miyamoto's Answer
 
@@ -100,7 +100,7 @@ Shigeru Miyamoto, of all people, said it: "I believe this is a revelation of cre
 
 My heart was full. (So much so that I thought I might as well forget tomorrow's keynote and go straight back to Tokyo.)
 
-Miyamoto did not say "immature" out of modesty. He was saying that we are still in a transitional period and will eventually step up into the phases where we expand and enrich the substance of our creativity — that there was still more that could be done. It was a declaration of faith in the future and the possibilities of games. While the analysts laid the predicament at the feet of external factors, Miyamoto said there were still things they had not done, turned the problem inward rather than outward, and questioned their own immaturity and their own creativity.
+Miyamoto did not say "immature" out of modesty. He was saying that "we … are still in a transitional period and will eventually step up into the phases where we expand and enrich the substance of our creativity" — that there was still more that could be done. It was a declaration of faith in the future and the possibilities of games. While the analysts laid the predicament at the feet of external factors, Miyamoto said there were still things they had not done, turned the problem inward rather than outward, and questioned their own immaturity and their own creativity.
 
 ## What Followed
 
