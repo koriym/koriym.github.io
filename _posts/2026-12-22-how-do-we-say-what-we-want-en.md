@@ -139,7 +139,7 @@ Until now, people could read the code to learn how a requirement had been interp
 
 What replaces code review is one question. **What expresses the design in place of code** is another. The experts' discussion offers many answers to the first. The answer to the second is still not clear.
 
-In [the next article](/blog/2026/12/22/what-do-we-read-instead-of-code-en), we build an application from a one-line story with the story-driven development of BEAR.Sunday. We follow, on the actual screens and files, what people read, what they check, and where the agent's interpretation is left behind.
+In [the next article](/blog/2026/12/22/design-the-meaning-not-the-code-en), we build an application from a one-line story with the story-driven development of BEAR.Sunday. We follow, on the actual screens and files, what people read, what they check, and where the agent's interpretation is left behind.
 
 ## References
 

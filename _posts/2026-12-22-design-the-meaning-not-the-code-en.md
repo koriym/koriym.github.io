@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "What Do We Read Instead of Code? Building an App Story-Driven"
+title: "Design the Meaning, Not the Code: Stories and ALPS"
 date: 2026-12-22 23:51:00 +0900
 comments: true
 categories: ["blog"]
@@ -10,16 +10,16 @@ tags:
  - PHP
  - BEAR.Sunday
  - ALPS
-permalink: /blog/2026/12/22/what-do-we-read-instead-of-code-en
+permalink: /blog/2026/12/22/design-the-meaning-not-the-code-en
 image:
-  path: /images/2026-12-22-what-do-we-read-instead-of-code/alps-machine.jpg
+  path: /images/2026-12-22-design-the-meaning-not-the-code/alps-machine.jpg
   width: 1774
   height: 887
 lang: en_US
 description: "From a one-line story to a working app with BEAR.Sunday's story-driven development. The user read four things, none of them code: the stories, the ALPS profile, the wireframes and the sample data."
 ---
 
-![ALPS drawn as a machine in an old notebook: a story scroll is pulled in, and two states, Things I lent and Loan, are joined by arrows](/images/2026-12-22-what-do-we-read-instead-of-code/alps-machine.jpg)
+![ALPS drawn as a machine in an old notebook: a story scroll is pulled in, and two states, Things I lent and Loan, are joined by arrows](/images/2026-12-22-design-the-meaning-not-the-code/alps-machine.jpg)
 
 日本語版：[コードの代わりに何を読むのか：ストーリー駆動でアプリをつくる](https://qiita.com/koriym/items/05af6028690bbc88c720)（Qiita）
 
@@ -37,7 +37,7 @@ BEAR.Sunday's proposal is story-driven development. Given a story to start from,
 
 This is the diagram from [Agent Coding](https://bearsunday.github.io/manuals/1.0/en/agent-coding.html) in the BEAR.Sunday manual, with the points added where the user checked something in this project. The yellow circles are where the agent waits for the user. The second line of each step is the file that the step leaves.
 
-![The flow of story-driven development](/images/2026-12-22-what-do-we-read-instead-of-code/flow.png)
+![The flow of story-driven development](/images/2026-12-22-design-the-meaning-not-the-code/flow.png)
 
 All the user does is look at what is shown at the four yellow circles, and either approve it or ask for a change.
 
@@ -96,7 +96,7 @@ If you are satisfied with the stories the agent has put in order, approve them a
 
 From the stories and any material it was given, the agent designs the information of the application. Information architecture (IA) decides what screens the application has, which operation leads to which screen, and what items appear on each screen. ALPS (Application-Level Profile Semantics) is a format for writing that down. Screens are called states, operations are called transitions, and items are called semantic fields. Each is given a name (`id`) and a description for people to read (`title` and `doc`).
 
-![The ALPS document](/images/2026-12-22-what-do-we-read-instead-of-code/alps-doc.png)
+![The ALPS document](/images/2026-12-22-design-the-meaning-not-the-code/alps-doc.png)
 
 | Kind | Semantic descriptors (the meaning of a piece of information, given an ID) |
 | --- | --- |
@@ -109,7 +109,7 @@ From the stories and any material it was given, the agent designs the informatio
 
 With only the screens and the operations, the diagram looks like this. A box is a screen (state) and an arrow is an operation (transition). The arrow points to the screen you move to after the operation.
 
-![The screens and operations in ALPS](/images/2026-12-22-what-do-we-read-instead-of-code/alps-screens.png)
+![The screens and operations in ALPS](/images/2026-12-22-design-the-meaning-not-the-code/alps-screens.png)
 
 ALPS can be corrected in the same way as the stories. The agent starts an ALPS editor that opens in the browser and hands it to you. You edit while looking at the diagram and the descriptions, and the Save button writes the result back to `alps.json`. The agent reads the difference and makes the same change in the artifacts that follow. If there is nothing to correct, approve it and move on.
 
@@ -119,7 +119,7 @@ For more about ALPS, see [the ALPS manual](https://www.app-state-diagram.com/man
 
 Once ALPS is approved, the agent makes a draft of the screens from it: semantic wireframes.
 
-![The wireframe of the loan screen](/images/2026-12-22-what-do-we-read-instead-of-code/wireframe-loan.png)
+![The wireframe of the loan screen](/images/2026-12-22-design-the-meaning-not-the-code/wireframe-loan.png)
 
 This is a wireframe of content only, with neither color nor layout decided. What is decided here is what appears on a screen and what can be done there. Making the content with real words before deciding the layout is also introduced in an Adobe article, "[Creating content directly in wireframes](https://blog.adobe.com/jp/publish/2022/04/25/cc-web-using-real-content-in-wireframes-prototypes)" (in Japanese). The small `.itemName` and `.doReturnLoan` above the parts are ALPS IDs. They tell you which item and which operation of ALPS appears where on the screen.
 
@@ -129,7 +129,7 @@ The wireframes are HTML files. Open them in a browser, and the links and buttons
 
 Once the wireframes are approved, the agent makes sample data (Fake data), puts it into the wireframes, and shows them in a look close to the finished one.
 
-![The list with sample data](/images/2026-12-22-what-do-we-read-instead-of-code/fake-loanindex.png)
+![The list with sample data](/images/2026-12-22-design-the-meaning-not-the-code/fake-loanindex.png)
 
 The Fake data is made by a script that the agent writes. One loan, for example, looks like this. (A takoyaki maker is a griddle for octopus dumplings.)
 
@@ -169,7 +169,7 @@ The story tests are written to check the rules of the stories. A test moves forw
 
 The test says: open the list, open the takoyaki maker's record with `goLoan`, and mark it with `doReturnLoan`. It checks that you end up at `/loan`, and that the returned date is "today" in the sample data (2026-12-15).
 
-![The links the story test follows](/images/2026-12-22-what-do-we-read-instead-of-code/story-test.png)
+![The links the story test follows](/images/2026-12-22-design-the-meaning-not-the-code/story-test.png)
 
 The links it follows are declared in the application's code too, with the same IDs as in ALPS (`goLoan`, `doReturnLoan` and so on).
 
@@ -185,7 +185,7 @@ Development starts from the stories, and testing is based on the stories. Story 
 
 The tests are listed by story. Open one, and you see in order the links it followed, the HTTP exchanges, and the screenshots of the screens. Operations decided in ALPS that no test follows are listed as well.
 
-![A page of Story Docs](/images/2026-12-22-what-do-we-read-instead-of-code/storydoc-mark.png)
+![A page of Story Docs](/images/2026-12-22-design-the-meaning-not-the-code/storydoc-mark.png)
 
 The HTTP exchanges are the log of running the same story over real HTTP. For the API and for HTML, each request is recorded with the `curl` command that sends it and the response that came back, headers and body. Run the command yourself, and you can send the same request again and check.
 
@@ -215,7 +215,7 @@ The look can be checked with screenshots. The approved screens are saved as imag
 
 The screenshots in Story Docs include the screens shown when something is refused. The next one is cut from the page of the test for the rule that a day after today cannot be chosen. Send "Record a loan" with a future date, and it is refused, with how to fix it.
 
-![Story Docs: the screen that refuses a future date](/images/2026-12-22-what-do-we-read-instead-of-code/storydoc-error.png)
+![Story Docs: the screen that refuses a future date](/images/2026-12-22-design-the-meaning-not-the-code/storydoc-error.png)
 
 You can check a rule of the stories all the way to how it looks on the screen.
 
@@ -242,7 +242,7 @@ You can check a rule of the stories all the way to how it looks on the screen.
 
 The Fake data is used not only for the approved screens but also for the shape of the data, the story tests, and the initial data of the real database.
 
-![The layers that share the Fake data](/images/2026-12-22-what-do-we-read-instead-of-code/fake-layers.png)
+![The layers that share the Fake data](/images/2026-12-22-design-the-meaning-not-the-code/fake-layers.png)
 
 "Takoyaki maker, Tanaka, 2026-08-22" at the top of the list appears in the approved screens, in the tests, and in Story Docs. Everyone can talk while looking at the same data, so the Fake data becomes a common language between frontend and backend, and between people and AI.
 
@@ -252,7 +252,7 @@ The application does not read the wireframes (`mock/`), so they remain after the
 
 The finished application can be switched in the same way. Add `?level=2` to the public demo below, and the running application takes on the look with the ALPS ID labels.
 
-![The running application in the labeled look](/images/2026-12-22-what-do-we-read-instead-of-code/loanindex-level2.png)
+![The running application in the labeled look](/images/2026-12-22-design-the-meaning-not-the-code/loanindex-level2.png)
 
 ## Summary
 
