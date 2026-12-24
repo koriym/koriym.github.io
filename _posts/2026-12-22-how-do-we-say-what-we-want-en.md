@@ -14,7 +14,7 @@ description: "Agents write the code now. What is left for people is saying what 
 
 *Answers from the experts in agentic coding: Thariq Shihipar, Simon Willison, Justin McCarthy, Ryan Lopopolo, Birgitta Böckeler, Addy Osmani, Christoph Treude*
 
-This is an English version of [an article I wrote in Japanese on Qiita](https://qiita.com/koriym/items/dbd31fc66583a22be949).
+日本語版：[人はどう伝え、どう確かめるのか](https://qiita.com/koriym/items/dbd31fc66583a22be949)（Qiita）
 
 ## Frameworks for Humans
 

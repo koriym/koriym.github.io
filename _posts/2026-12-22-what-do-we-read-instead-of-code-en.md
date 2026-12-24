@@ -21,7 +21,9 @@ description: "From a one-line story to a working app with BEAR.Sunday's story-dr
 
 ![ALPS drawn as a machine in an old notebook: a story scroll is pulled in, and two states, Things I lent and Loan, are joined by arrows](/images/2026-12-22-what-do-we-read-instead-of-code/alps-machine.jpg)
 
-This is an English version of [an article I wrote in Japanese on Qiita](https://qiita.com/koriym/items/05af6028690bbc88c720). The app was built in Japanese. For this version, its text and sample data were put into English, and the screenshots were taken again.
+日本語版：[コードの代わりに何を読むのか：ストーリー駆動でアプリをつくる](https://qiita.com/koriym/items/05af6028690bbc88c720)（Qiita）
+
+The app in this article was built in Japanese. For the English version, its text and sample data were put into English, and the screenshots were taken again.
 
 <style>.wrap pre { white-space: pre-wrap; overflow-wrap: anywhere; }</style>
 
