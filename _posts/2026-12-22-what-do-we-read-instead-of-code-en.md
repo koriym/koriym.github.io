@@ -12,12 +12,14 @@ tags:
  - ALPS
 permalink: /blog/2026/12/22/what-do-we-read-instead-of-code-en
 image:
-  path: /images/2026-12-22-what-do-we-read-instead-of-code/flow.png
-  width: 2202
-  height: 2142
+  path: /images/2026-12-22-what-do-we-read-instead-of-code/alps-machine.jpg
+  width: 1774
+  height: 887
 lang: en_US
 description: "From a one-line story to a working app with BEAR.Sunday's story-driven development. The user read four things, none of them code: the stories, the ALPS profile, the wireframes and the sample data."
 ---
+
+![ALPS drawn as a machine in an old notebook: a story scroll is pulled in, and two states, Things I lent and Loan, are joined by arrows](/images/2026-12-22-what-do-we-read-instead-of-code/alps-machine.jpg)
 
 This is an English version of [an article I wrote in Japanese on Qiita](https://qiita.com/koriym/items/05af6028690bbc88c720). The app was built in Japanese. For this version, its text and sample data were put into English, and the screenshots were taken again.
 
