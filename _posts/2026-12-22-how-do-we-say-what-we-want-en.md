@@ -8,9 +8,15 @@ tags:
  - AI
  - agent
 permalink: /blog/2026/12/22/how-do-we-say-what-we-want-en
+image:
+  path: /images/2026-12-22-how-do-we-say-what-we-want/threads.jpg
+  width: 1774
+  height: 887
 lang: en_US
 description: "Agents write the code now. What is left for people is saying what they want and checking what was built. Seven practitioners and researchers answer how, and they do not agree."
 ---
+
+![Many thin lines leave the left edge in order, tangle in the middle, and only seven red ones reach the point on the right](/images/2026-12-22-how-do-we-say-what-we-want/threads.jpg)
 
 *Answers from the experts in agentic coding: Thariq Shihipar, Simon Willison, Justin McCarthy, Ryan Lopopolo, Birgitta Böckeler, Addy Osmani, Christoph Treude*
 
