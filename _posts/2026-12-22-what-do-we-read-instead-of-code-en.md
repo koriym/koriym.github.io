@@ -39,10 +39,6 @@ All the user does is look at what is shown at the four yellow circles, and eithe
 
 In the headings below, `story2alps` means "from story to ALPS," and `alps2…` means "from ALPS to …". Once ALPS is settled, the screens, the data and the application are all derived from it.
 
-Here is the whole flow in a 90-second video, with captions in Japanese.
-
-<iframe width="668" height="376" src="https://www.youtube.com/embed/C1Fnwmq_zjU" title="From a one-line story to an application" frameborder="0" allow="encrypted-media; picture-in-picture" loading="lazy" allowfullscreen style="max-width:100%"></iframe>
-
 It is fine if the whole is not clear yet. We will go through it one step at a time.
 
 ## The First Story
@@ -330,5 +326,3 @@ I asked the agent that built the lending application (Claude Opus 5.5) what it t
 The stories did not simply turn into code. What came out is software designed by well-known principles: separation of commands and queries, dependency injection, HATEOAS and others.
 
 The user asked for none of those principles. What was handed over was two lines of text, and what was checked was four things only: the stories, a diagram, the screens and the sample data. **People settle the meaning; the guide and BEAR.Sunday take care of the principles.**
-
-So what happens if we hand over this skeleton and have it built in another language? I will try that in the next article.
