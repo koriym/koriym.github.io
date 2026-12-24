@@ -309,15 +309,15 @@ What people design is not the code but the **meaning**. The screens, the data an
 
 To try it, start from "[Agent Coding](https://bearsunday.github.io/manuals/1.0/en/agent-coding.html)" in the manual, or the "[story-driven tutorial](https://github.com/bearsunday/BEAR.Kata/blob/1.x/examples/apps/todo/tutorial/README.md)" (in Japanese), which builds a ToDo application in ten chapters.
 
-The lending application built here is public. PHP runs in WebAssembly, so a browser is all you need. The data stays in that browser, and a reset puts the sample data back. The app and the pages below are in Japanese.
+The lending application built here is public. PHP runs in WebAssembly, so a browser is all you need. The data stays in that browser, and a reset puts the sample data back.
 
-- [Demo](https://bearsunday.github.io/MyVendor.Lend/play/) ([reset](https://bearsunday.github.io/MyVendor.Lend/play/?reset), [wireframe look](https://bearsunday.github.io/MyVendor.Lend/play/?level=2), [finished look](https://bearsunday.github.io/MyVendor.Lend/play/?level=3))
-- [ALPS](https://bearsunday.github.io/MyVendor.Lend/alps.html)
-- [Story Docs](https://bearsunday.github.io/MyVendor.Lend/storydoc/)
-- [API Doc](https://bearsunday.github.io/MyVendor.Lend/apidoc/)
-- [Source (stories.md and the rest)](https://github.com/bearsunday/MyVendor.Lend)
+- [Demo](https://bearsunday.github.io/MyVendor.Lend/en/play/) ([reset](https://bearsunday.github.io/MyVendor.Lend/en/play/?reset), [wireframe look](https://bearsunday.github.io/MyVendor.Lend/en/play/?level=2), [finished look](https://bearsunday.github.io/MyVendor.Lend/en/play/?level=3))
+- [ALPS](https://bearsunday.github.io/MyVendor.Lend/en/alps.html)
+- [Story Docs](https://bearsunday.github.io/MyVendor.Lend/en/storydoc/)
+- [API Doc](https://bearsunday.github.io/MyVendor.Lend/en/apidoc/)
+- [Source (stories.md and the rest)](https://github.com/bearsunday/MyVendor.Lend) (`stories.md` is in Japanese)
 
-I also had a larger application built with the same steps: [an application for a music school](https://bearsunday.github.io/MyVendor.MusicSchool/), where parents, teachers and office staff each log in. [The demo](https://bearsunday.github.io/MyVendor.MusicSchool/play/) has the login details filled in from the start, so you can try it right away.
+I also had a larger application built with the same steps: [an application for a music school](https://bearsunday.github.io/MyVendor.MusicSchool/), where parents, teachers and office staff each log in. [The demo](https://bearsunday.github.io/MyVendor.MusicSchool/play/) has the login details filled in from the start, so you can try it right away. Its screens are in Japanese.
 
 ## What the Agent Thought
 
